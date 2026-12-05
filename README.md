@@ -1,0 +1,1 @@
+# TouhouLostWord-DataRepository
